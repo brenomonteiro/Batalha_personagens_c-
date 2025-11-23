@@ -1,0 +1,14 @@
+C:\Users\Breno\Desktop\pjd\programação-ead\ead2\Batalha_personagens_c-\JogoCombate\bin\Debug\net8.0\JogoCombate.exe
+C:\Users\Breno\Desktop\pjd\programação-ead\ead2\Batalha_personagens_c-\JogoCombate\bin\Debug\net8.0\JogoCombate.deps.json
+C:\Users\Breno\Desktop\pjd\programação-ead\ead2\Batalha_personagens_c-\JogoCombate\bin\Debug\net8.0\JogoCombate.runtimeconfig.json
+C:\Users\Breno\Desktop\pjd\programação-ead\ead2\Batalha_personagens_c-\JogoCombate\bin\Debug\net8.0\JogoCombate.dll
+C:\Users\Breno\Desktop\pjd\programação-ead\ead2\Batalha_personagens_c-\JogoCombate\bin\Debug\net8.0\JogoCombate.pdb
+C:\Users\Breno\Desktop\pjd\programação-ead\ead2\Batalha_personagens_c-\JogoCombate\obj\Debug\net8.0\JogoCombate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Breno\Desktop\pjd\programação-ead\ead2\Batalha_personagens_c-\JogoCombate\obj\Debug\net8.0\JogoCombate.AssemblyInfoInputs.cache
+C:\Users\Breno\Desktop\pjd\programação-ead\ead2\Batalha_personagens_c-\JogoCombate\obj\Debug\net8.0\JogoCombate.AssemblyInfo.cs
+C:\Users\Breno\Desktop\pjd\programação-ead\ead2\Batalha_personagens_c-\JogoCombate\obj\Debug\net8.0\JogoCombate.csproj.CoreCompileInputs.cache
+C:\Users\Breno\Desktop\pjd\programação-ead\ead2\Batalha_personagens_c-\JogoCombate\obj\Debug\net8.0\JogoCombate.dll
+C:\Users\Breno\Desktop\pjd\programação-ead\ead2\Batalha_personagens_c-\JogoCombate\obj\Debug\net8.0\refint\JogoCombate.dll
+C:\Users\Breno\Desktop\pjd\programação-ead\ead2\Batalha_personagens_c-\JogoCombate\obj\Debug\net8.0\JogoCombate.pdb
+C:\Users\Breno\Desktop\pjd\programação-ead\ead2\Batalha_personagens_c-\JogoCombate\obj\Debug\net8.0\JogoCombate.genruntimeconfig.cache
+C:\Users\Breno\Desktop\pjd\programação-ead\ead2\Batalha_personagens_c-\JogoCombate\obj\Debug\net8.0\ref\JogoCombate.dll

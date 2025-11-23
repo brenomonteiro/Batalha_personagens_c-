@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "JogoCombate/1.0.0": {
+        "runtime": {
+          "JogoCombate.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "JogoCombate/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
